@@ -10,3 +10,4 @@
 3. 重複進行1,2的動作，每次比較到上一輪的最後一個元素。
 4. 重複進行以上動作直到沒有元素需要比較。
 
+![Bubble Sort](http://www.tsnien.idv.tw/Java1_WebBook/插圖/chap7/圖%207-12.png)
