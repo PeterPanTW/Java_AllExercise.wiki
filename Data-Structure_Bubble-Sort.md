@@ -13,7 +13,7 @@
 ![Bubble Sort](http://www.tsnien.idv.tw/Java1_WebBook/插圖/chap7/圖%207-12.png)
  
  
-對於初學者來說要馬上理解氣泡排序髮的原理和規則並不容易，下圖我用三個杯子交換裡面的內容物來講解同時可以參考Java_AllExercise/Java_ArrayDataStructure/ SortGrade_BubbleSort 當中所使用的方式就是用杯子交換內容物的概念去實做！！
+對於初學者來說要馬上理解氣泡排序髮的原理和規則並不容易，下圖我用三個杯子交換裡面的內容物來講解同時可以參考**Java_AllExercise/Java_ArrayDataStructure/ SortGrade_BubbleSort** 當中所使用的方式就是用杯子交換內容物的概念去實做！！
  
 ![杯子](http://www.tsnien.idv.tw/Java1_WebBook/插圖/chap7/圖%207-13.png)
  
