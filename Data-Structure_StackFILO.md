@@ -1,6 +1,8 @@
 # **Stack（First In Last Out）**
 
 ![Stack](http://www.tsnien.idv.tw/Java2_WebBook/插圖/chap4/圖%204-20.png)
+  
+  
 ![Stack2](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Data_stack.svg/391px-Data_stack.svg.png)
   
 
